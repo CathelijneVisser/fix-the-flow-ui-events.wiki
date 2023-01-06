@@ -6,6 +6,8 @@ Welcome to the fix-the-flow-ui-events wiki!
 
 ![image](https://user-images.githubusercontent.com/112855711/211020804-83466155-80d4-4c2d-9be4-9681f4b59afc.png)
 
+Als je op de knop drukt dan verandert de achtergrond in een gradient.
+
 ![image](https://user-images.githubusercontent.com/112855711/211020877-c6df8d10-83e9-4a31-a342-440f64b8b031.png)
 
 ![image](https://user-images.githubusercontent.com/112855711/211020948-d2577115-cf92-4e06-991b-d0faf5a89d46.png)
