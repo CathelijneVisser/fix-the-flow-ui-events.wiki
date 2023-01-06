@@ -1,6 +1,8 @@
 Welcome to the fix-the-flow-ui-events wiki!
+## Analyseren:
 
-## schetsen:
+
+## Ontwerpen:
 
 ![image](https://user-images.githubusercontent.com/112855711/211020804-83466155-80d4-4c2d-9be4-9681f4b59afc.png)
 
