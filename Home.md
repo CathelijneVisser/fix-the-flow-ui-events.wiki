@@ -31,9 +31,24 @@ Ik heb met javascript een eventlistener voor mouseout op de knop gezet, die geef
 
 <img src=https://user-images.githubusercontent.com/112855711/211021895-111954c9-59fc-431d-af4d-cf0a02b62379.png alt="" width=60% >
 
+Als je dubbel clickt op de knop code dan springt de knop 2x de lucht in.
+Ik heb met javascript een eventlistener voor dbclick op de knop gezet, die geeft de knop een class die gekoppelt is aan een keyframe animatie in css.
 
 <img src=https://user-images.githubusercontent.com/112855711/211021955-b0037b2e-3174-4ad1-aaac-d5e2c050e3f9.png alt="" width=60% >
 
+Als je op een touchscreen over de knop fix heen beweegt dan verspringt de knop heen en weer.
+Ik heb bij javascript de eventlistener touchmove gebruikt die de knop dan een class geeft waardoor er een animatie aan springt die de knop heen en weer schud door middel van rotate z.
+
 <img src=https://user-images.githubusercontent.com/112855711/211022001-50fc2a54-5ad5-45d8-9dd3-c58bf98c67ae.png alt="" width=60% >
 
+Als de pagina geladen word dan vallen alle knoppen naar de onderkant van je scherm en zweven daarna weer omhoog.
+Ik heb bij javascript de eventlistener load genruikt, die geeft de body een class en in css krijgt die class een animatie die het scherm door middel van translate y omhoog en omlaag verplaatst.
+
 <img src=https://user-images.githubusercontent.com/112855711/211022038-8a6812ca-3558-4adc-9d18-be0894f3e1fc.png alt="" width=60% >
+
+Als je een wilikeurige toets indrukt dan verandert de achtergrond van kleur, de achtergrond gaat de kleuren van de regenboog af.
+Ik heb een eventlistener keydown gebruikt, die zorgt ervoor dat een variable met een omhoog gaat in zijn waarde. Die variable verteld welke kleur er uit een string met de kleuren moet worden gepakt. 
+
+
+
+
