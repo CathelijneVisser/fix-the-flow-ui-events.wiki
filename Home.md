@@ -42,13 +42,28 @@ Ik heb bij javascript de eventlistener touchmove gebruikt die de knop dan een cl
 <img src=https://user-images.githubusercontent.com/112855711/211022001-50fc2a54-5ad5-45d8-9dd3-c58bf98c67ae.png alt="" width=60% >
 
 Als de pagina geladen word dan vallen alle knoppen naar de onderkant van je scherm en zweven daarna weer omhoog.
-Ik heb bij javascript de eventlistener load genruikt, die geeft de body een class en in css krijgt die class een animatie die het scherm door middel van translate y omhoog en omlaag verplaatst.
+Ik heb bij javascript de eventlistener load gebruikt, die geeft de body een class en in css krijgt die class een animatie die het scherm door middel van translate y omhoog en omlaag verplaatst.
+
+![ktia 9](https://user-images.githubusercontent.com/112855711/213174026-90bcbf80-3f59-42e4-9532-d7cd61426276.png)
+
+Als de window groter of kleiner gemaakt word, dan schudden alle element daarna horizontaal heen en weer.
+Ik heb in javascript de eventlistener resize gebruikt, die geeft de body een class en in css krijgt die class een animatie die het scherm heen en weer verplaatst.
 
 <img src=https://user-images.githubusercontent.com/112855711/211022038-8a6812ca-3558-4adc-9d18-be0894f3e1fc.png alt="" width=60% >
 
 Als je een wilikeurige toets indrukt dan verandert de achtergrond van kleur, de achtergrond gaat de kleuren van de regenboog af.
 Ik heb een eventlistener keydown gebruikt, die zorgt ervoor dat een variable met een omhoog gaat in zijn waarde. Die variable verteld welke kleur er uit een string met de kleuren moet worden gepakt. 
 
+## Bouwen:
 
+Het bouwen ging redelijk soepel omdat er een voorbeeld stond waar je kon kijken hoe het ookal weer precies moest. Ik had wat moeite met de keyframes maar na een beetje struggels klikt het ineens en ging het een stuk beter.
 
+Ik ben er tijdens het bouwen achter gekomen dat je in javascript geen load en rezise addeventlisteners tegelijk moet gebruiken, want ze triggeren elkaar. Ik heb de load addeventlistener uitgecomment waardoor je niet in een infined loop vast zit.
 
+Ik had bij de laatste wat problemen omdat ik in javascript niet helemaal wist hoe ik arrays moest gebruiken. En omdat ik onnodig een for loop gebruikte, ik heb toen samen met Koop het werkend gekregen en ik heb in een comment uitgelegd hoe het werkt.
+
+## Integreren:
+Ik heb de reposetory van fdnd geforked. En ik heb de site via github pages live gezet.
+
+## Testen:
+Ik heb tijdens het bouwen getest zodat ik problemen meteen kon vinden en oplossen. 
